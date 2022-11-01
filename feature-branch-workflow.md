@@ -2,7 +2,9 @@ As we begin working on the new direction for our collaborative artware, we're go
 
 ## 0. pick a task or create a new one
 
-Go to the [Issues](https://github.com/net-art-uchicago/paintArtware2.1/issues) page on the class repo and either leave a comment on an issue/task that you want to work on so that I assign it to you, or click the "New Issue" button to create a new task for yourself. Create a title and describe what it is you plan to create in the comment area. Or, alternatively, you can respond to a "bug" or "enhancement" issue that I (or someone else in class) created stating your interest in working on that task.
+Go to the [Issues](https://github.com/net-art-uchicago/paintArtware2.1/issues) page on the class repo and either leave a comment on an issue/task that you want to work on so that I assign it to you, or click the "New Issue" button to create a new task for yourself.
+
+In the Issue's description (or in your comment response) **explain how you plan to execute this task**. Describe what you imagine your steps are going to be while working on this task. What sorts of functions will you create? What sort of logic do you need? Are you planning on working with any data? If you found a tutorial you think could help, mention it and link to it, if you found a library you plan to use, mention and link to that as well. Once I've approved your plan you can get started working on your feature.
 
 ## 1. make sure your main branch is up to date
 
