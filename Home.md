@@ -14,7 +14,7 @@ On this Wiki you'll find a collection of class notes, references and documentati
 - ["feature branch" workflow](feature-branch-workflow)
 ---
 ## misc dev notes
-- [coding-style](coding-style.md)
+- [coding-style](coding-style)
 - [datasets](datasets)
 - [The Myth of Writing Code from "Scratch"](js-libraries)
 ---
